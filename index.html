@@ -3,72 +3,179 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quiet Games — Правовые документы</title>
+  <title>S4Games — Мобильные игры и цифровой контент</title>
   <style>
     :root {
-      --bg: #111318;
-      --card: #181b22;
-      --border: rgba(214, 180, 114, 0.34);
-      --text: #f3ecdc;
-      --muted: #c2c5cb;
+      --bg: #111619;
+      --card: #182024;
+      --panel: rgba(0, 0, 0, 0.24);
+      --border: rgba(214, 180, 114, 0.30);
+      --text: #f2eee6;
+      --muted: #c2c9cc;
       --accent: #e0be7c;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 32px 16px 48px;
+      padding: 28px 14px 48px;
       background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      line-height: 1.65;
+      font-size: 16px;
+      line-height: 1.62;
     }
     main {
-      max-width: 760px;
+      max-width: 840px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 20px;
-      padding: 32px 28px;
+      padding: 32px 26px;
     }
     h1 {
       margin: 0 0 8px;
       font-size: 28px;
       color: var(--accent);
     }
-    p { margin: 0 0 20px; color: var(--muted); }
-    ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-    a {
-      display: block;
-      padding: 16px 20px;
-      border-radius: 14px;
+    h2 {
+      margin: 28px 0 12px;
+      font-size: 20px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p { margin: 0 0 12px; color: var(--muted); }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin: 14px 0 18px;
+    }
+    .item {
+      background: var(--panel);
       border: 1px solid var(--border);
-      background: rgba(0, 0, 0, 0.22);
-      color: var(--text);
-      text-decoration: none;
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .item-title {
       font-size: 18px;
       font-weight: 600;
+      color: var(--text);
     }
-    a:hover { border-color: var(--accent); color: var(--accent); }
+    .item-desc {
+      font-size: 15px;
+      color: var(--muted);
+    }
+    .price {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+    }
+    .links a {
+      display: block;
+      padding: 14px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .links a:hover { border-color: var(--accent); color: var(--accent); }
+    a { color: var(--accent); }
+    ul.info { margin: 0 0 12px; padding-left: 20px; color: var(--muted); }
+    ul.info li { margin-bottom: 6px; }
     footer {
       margin-top: 28px;
       padding-top: 18px;
       border-top: 1px solid var(--border);
       font-size: 14px;
       color: var(--muted);
+      line-height: 1.7;
+    }
+    @media (max-width: 560px) {
+      main { padding: 22px 16px; }
+      h1 { font-size: 24px; }
     }
   </style>
 </head>
 <body>
   <main>
-    <h1>Quiet Games</h1>
-    <p>Правовые документы и политики конфиденциальности игр студии.</p>
-    <ul>
+    <h1>S4Games</h1>
+    <p>Независимая разработка мобильных игр для Android (RuStore): серия логических игр <strong>Quiet Games</strong> («Маджонг Классика», «Блок Бласт» и др.) и игровой проект <strong>Sector 4</strong>.</p>
+
+    <h2>Наши проекты</h2>
+    <div class="cards">
+      <div class="item">
+        <div>
+          <div class="item-title">Quiet Games</div>
+          <div class="item-desc">Классические логические игры и головоломки без интернета: «Маджонг Классика», «Блок Бласт» и новые настольные игры.</div>
+        </div>
+      </div>
+      <div class="item">
+        <div>
+          <div class="item-title">Sector 4</div>
+          <div class="item-desc">Атмосферный мобильный проект в жанре кликера и выживания (в разработке).</div>
+        </div>
+      </div>
+    </div>
+
+    <h2>Цифровой контент в играх</h2>
+    <p>Опциональные разовые цифровые покупки собственного производства внутри мобильных игр (базовый игровой процесс бесплатен, подписок нет; точная цена отображается в игре перед оплатой):</p>
+    <div class="cards">
+      <div class="item">
+        <div>
+          <div class="item-title">Отключение рекламы навсегда</div>
+          <div class="item-desc">Разовая покупка. Навсегда убирает баннерную и межстраничную рекламу в выбранной игре.</div>
+        </div>
+        <div class="price">299 ₽</div>
+      </div>
+      <div class="item">
+        <div>
+          <div class="item-title">Премиальное оформление</div>
+          <div class="item-desc">Разовая покупка. Дополнительный визуальный набор оформления и декоративных элементов в выбранной игре.</div>
+        </div>
+        <div class="price">149 ₽</div>
+      </div>
+      <div class="item">
+        <div>
+          <div class="item-title">Игровой набор поддержки</div>
+          <div class="item-desc">Разовая покупка. Дополнительный косметический или игровой набор внутри поддерживаемых проектов.</div>
+        </div>
+        <div class="price">от 99 ₽</div>
+      </div>
+    </div>
+
+    <h2>Оплата, получение и возврат</h2>
+    <ul class="info">
+      <li><strong>Способы оплаты:</strong> СБП (Система быстрых платежей) и банковские карты РФ через платёжный сервис Robokassa. После оплаты электронный чек НПД автоматически отправляется на указанный покупателем email.</li>
+      <li><strong>Предоставление цифрового контента:</strong> доступ к оплаченной функции или набору активируется автоматически в мобильном приложении сразу после подтверждения платежа.</li>
+      <li><strong>Восстановление покупок:</strong> при переустановке игры или смене устройства покупки восстанавливаются по email, указанному при оплате.</li>
+      <li><strong>Отказ и возврат средств:</strong> если оплаченный цифровой контент не был активирован из-за технического сбоя либо платёж списался ошибочно дважды, напишите на <a href="mailto:s4.agent@yandex.ru">s4.agent@yandex.ru</a> с указанием даты платежа и номера заказа/чека. Обращение рассматривается до 10 календарных дней; при подтверждении ошибки возврат осуществляется на исходный способ оплаты с аннулированием чека НПД.</li>
+    </ul>
+
+    <h2>Правовые документы</h2>
+    <ul class="links">
+      <li><a href="./offer/">Публичная оферта (условия приобретения цифрового контента и возврата)</a></li>
       <li><a href="./mahjong/privacy/">Маджонг Классика — Политика конфиденциальности</a></li>
       <li><a href="./blockblast/privacy/">Блок Бласт — Политика конфиденциальности</a></li>
     </ul>
+
     <footer>
-      Правообладатель: Федотов Дмитрий Юрьевич (самозанятый, плательщик НПД), ИНН 290126635234.<br>
-      Связь и поддержка: <a href="mailto:s4.agent@yandex.ru" style="display:inline;padding:0;border:0;background:none;font-size:inherit;color:var(--accent);">s4.agent@yandex.ru</a>
+      <strong>Правообладатель и продавец:</strong> Федотов Дмитрий Юрьевич (самозанятый — плательщик налога на профессиональный доход, НПД)<br>
+      <strong>ИНН:</strong> 290126635234<br>
+      <strong>Поддержка и обращения пользователей:</strong> <a href="mailto:s4.agent@yandex.ru">s4.agent@yandex.ru</a>
     </footer>
   </main>
 </body>
